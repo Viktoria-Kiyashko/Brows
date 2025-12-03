@@ -60,6 +60,7 @@ body{
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  box-sizing: border-box;
   
 }
 
@@ -272,6 +273,7 @@ height: clamp(360px, 48vw, 600px);
 }
 .div_certificate_block img{
     width: clamp(300px, 40vw, 500px);
+    max-width: 100%;
 height: clamp(360px, 48vw, 600px);
 box-shadow: 58px 33px 4px rgba(255, 255, 255, 0.6);
 border-radius: 0px 100px;
